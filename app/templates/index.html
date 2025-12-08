@@ -21,6 +21,8 @@
     </ul>
 
     <h2>Estado Actual del Inventario</h2>
+ <h2>Estado Actual del Inventario</h2>
+<h2>Estado Actual del Inventario</h2>
     <table>
         <thead>
             <tr>
@@ -30,14 +32,12 @@
             </tr>
         </thead>
         <tbody>
-            {% for item in items %}
-            <tr>
+            {% for item in items %}  <tr>
                 <td>{{ item.id }}</td>
                 <td>{{ item.name }}</td>
                 <td>{{ item.quantity }}</td>
             </tr>
-            {% endfor %}
-        </tbody>
+            {% endfor %}           </tbody>
     </table>
 </body>
 </html>
